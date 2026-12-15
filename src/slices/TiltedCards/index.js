@@ -58,7 +58,7 @@ const TiltedCards = ({ slice }) => {
     <section
       data-slice-type={slice.slice_type}
       data-slice-variation={slice.variation}
-      className="universal-padding mt-0 md:mt-12"
+      className="universal-padding mt-0 md:mt-3"
     >
       {slice.primary.show_identifier && (
         <SliceIdentifier text={slice.primary.slice_identifier} />
