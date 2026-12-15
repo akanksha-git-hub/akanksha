@@ -2708,6 +2708,144 @@ export type ImpactcardshuffletwoDocument<Lang extends string = string> =
     Lang
   >;
 
+type JoinUsDocumentDataSlicesSlice =
+  | TiltedCardsSlice
+  | MagicSectionSlice
+  | ShowcaseV2Slice
+  | OurPartnersSlice
+  | CardsSlice
+  | MissionVisionSlice
+  | IconScrollShowcaseSlice;
+
+/**
+ * Content for Join Us documents
+ */
+interface JoinUsDocumentData {
+  /**
+   * Title field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.title
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  title: prismic.KeyTextField;
+
+  /**
+   * Title New field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.title_new
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  title_new: prismic.KeyTextField;
+
+  /**
+   * Sub Title field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.sub_title
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  sub_title: prismic.KeyTextField;
+
+  /**
+   * Sub Title New field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.sub_title_new
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  sub_title_new: prismic.KeyTextField;
+
+  /**
+   * Left Image field in *Join Us*
+   *
+   * - **Field Type**: Image
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.left_image
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#image
+   */
+  left_image: prismic.ImageField<never>;
+
+  /**
+   * Right Image field in *Join Us*
+   *
+   * - **Field Type**: Image
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.right_image
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#image
+   */
+  right_image: prismic.ImageField<never>;
+
+  /**
+   * Slice Zone field in *Join Us*
+   *
+   * - **Field Type**: Slice Zone
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.slices[]
+   * - **Tab**: Main
+   * - **Documentation**: https://prismic.io/docs/field#slices
+   */
+  slices: prismic.SliceZone<JoinUsDocumentDataSlicesSlice> /**
+   * Meta Title field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: A title of the page used for social media and search engines
+   * - **API ID Path**: join_us.meta_title
+   * - **Tab**: SEO & Metadata
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */;
+  meta_title: prismic.KeyTextField;
+
+  /**
+   * Meta Description field in *Join Us*
+   *
+   * - **Field Type**: Text
+   * - **Placeholder**: A brief summary of the page
+   * - **API ID Path**: join_us.meta_description
+   * - **Tab**: SEO & Metadata
+   * - **Documentation**: https://prismic.io/docs/field#key-text
+   */
+  meta_description: prismic.KeyTextField;
+
+  /**
+   * Meta Image field in *Join Us*
+   *
+   * - **Field Type**: Image
+   * - **Placeholder**: *None*
+   * - **API ID Path**: join_us.meta_image
+   * - **Tab**: SEO & Metadata
+   * - **Documentation**: https://prismic.io/docs/field#image
+   */
+  meta_image: prismic.ImageField<never>;
+}
+
+/**
+ * Join Us document from Prismic
+ *
+ * - **API ID**: `join_us`
+ * - **Repeatable**: `false`
+ * - **Documentation**: https://prismic.io/docs/custom-types
+ *
+ * @typeParam Lang - Language API ID of the document.
+ */
+export type JoinUsDocument<Lang extends string = string> =
+  prismic.PrismicDocumentWithoutUID<
+    Simplify<JoinUsDocumentData>,
+    "join_us",
+    Lang
+  >;
+
 type LocationsDocumentDataSlicesSlice =
   | IconShowcaseLocationSlice
   | FlagshipHeroSlice;
@@ -4664,6 +4802,7 @@ export type AllDocumentTypes =
   | ImpactDocument
   | ImpactcardshuffleoneDocument
   | ImpactcardshuffletwoDocument
+  | JoinUsDocument
   | LocationsDocument
   | NewsLetterDocument
   | NewsletterDocument
@@ -19981,6 +20120,9 @@ declare module "@prismicio/client" {
       ImpactcardshuffletwoDocument,
       ImpactcardshuffletwoDocumentData,
       ImpactcardshuffletwoDocumentDataYearPerformanceItem,
+      JoinUsDocument,
+      JoinUsDocumentData,
+      JoinUsDocumentDataSlicesSlice,
       LocationsDocument,
       LocationsDocumentData,
       LocationsDocumentDataSlicesSlice,

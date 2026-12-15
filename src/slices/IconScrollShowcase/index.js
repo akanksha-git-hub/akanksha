@@ -84,7 +84,7 @@ const IconScrollShowcase = ({ slice }) => {
       <section
         data-slice-type={slice.slice_type}
         data-slice-variation={slice.variation}
-        className="mt-16 flex flex-col items-center "
+        className="mt-16 flex flex-col universal-padding items-center "
       >
         <RenderIdentifier />
         {/* Render Different Components Based on Screen Size */}

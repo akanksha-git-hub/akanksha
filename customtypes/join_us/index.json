@@ -1,0 +1,111 @@
+{
+  "format": "page",
+  "id": "join_us",
+  "label": "Join Us",
+  "repeatable": false,
+  "status": true,
+  "json": {
+    "Main": {
+      "title": {
+        "type": "Text",
+        "config": {
+          "label": "Title",
+          "placeholder": ""
+        }
+      },
+      "title_new": {
+        "type": "Text",
+        "config": {
+          "label": "Title New",
+          "placeholder": ""
+        }
+      },
+      "sub_title": {
+        "type": "Text",
+        "config": {
+          "label": "Sub Title",
+          "placeholder": ""
+        }
+      },
+      "sub_title_new": {
+        "type": "Text",
+        "config": {
+          "label": "Sub Title New",
+          "placeholder": ""
+        }
+      },
+      "left_image": {
+        "type": "Image",
+        "config": {
+          "label": "Left Image",
+          "constraint": {},
+          "thumbnails": []
+        }
+      },
+      "right_image": {
+        "type": "Image",
+        "config": {
+          "label": "Right Image",
+          "constraint": {},
+          "thumbnails": []
+        }
+      },
+      "slices": {
+        "type": "Slices",
+        "fieldset": "Slice Zone",
+        "config": {
+          "choices": {
+            "tilted_cards": {
+              "type": "SharedSlice"
+            },
+            "magic_section": {
+              "type": "SharedSlice"
+            },
+            "showcase_v2": {
+              "type": "SharedSlice"
+            },
+            "our_partners": {
+              "type": "SharedSlice"
+            },
+            "cards": {
+              "type": "SharedSlice"
+            },
+            "mission_vision": {
+              "type": "SharedSlice"
+            },
+            "icon_scroll_showcase": {
+              "type": "SharedSlice"
+            }
+          }
+        }
+      }
+    },
+    "SEO & Metadata": {
+      "meta_title": {
+        "config": {
+          "label": "Meta Title",
+          "placeholder": "A title of the page used for social media and search engines"
+        },
+        "type": "Text"
+      },
+      "meta_description": {
+        "config": {
+          "label": "Meta Description",
+          "placeholder": "A brief summary of the page"
+        },
+        "type": "Text"
+      },
+      "meta_image": {
+        "config": {
+          "constraint": {
+            "height": 1260,
+            "width": 2400
+          },
+          "label": "Meta Image",
+          "thumbnails": []
+        },
+        "type": "Image"
+      }
+    }
+  }
+}
